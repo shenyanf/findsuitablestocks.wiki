@@ -1,2 +1,0 @@
-Welcome to the findsuitablestocks wiki!
-![运行结果](https://github.com/shenyanf/findsuitablestocks/example1.jpg)
